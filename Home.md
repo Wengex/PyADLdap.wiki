@@ -15,3 +15,9 @@ The object attributes in LDAP are processed as attributes of objects in python a
 - Python 2.7
   - python-ldap
 
+##Framework features
+
+- User authentication
+- Object management (user, groups, computers, etc)
+- Easy to use
+- Intuitive use
