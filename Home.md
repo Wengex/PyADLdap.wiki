@@ -28,3 +28,7 @@ The object attributes in LDAP are processed as attributes of objects in python a
 - [[Frequently Asked Questions]]
 - [[LDAP Over SSL]]
 - [[Examples]]
+
+##License
+
+pyADLdap is open source software and is released under the [General Public License v2.0](http://www.gnu.org/licenses/old-licenses/gpl-2.0.txt)
