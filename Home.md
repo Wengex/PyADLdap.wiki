@@ -24,6 +24,7 @@ The object attributes in LDAP are processed as attributes of objects in python a
 
 ##Index
 
+- [[Installation]]
 - [[API Documentation]]
 - [[Frequently Asked Questions]]
 - [[LDAP Over SSL]]
