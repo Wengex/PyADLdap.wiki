@@ -1,47 +1,50 @@
 ###adldap.py
-- [[class adLDAP]]
+This module has the only required class to import. adLDAP class automatically calls the others modules and classes.
+- [[class adLDAP]] ([[class adUtils]])
 
 ###adutils.py
-- [[class adUtils]]
+adLDAP class inherit all methods, attributes and properties from this classes, then, it is accesible from adLDAP object instance.
+- [[class adUtils]] (class object)
 
 ###adobjs.py
-- [[class adObjs]]
-- [[class adGroups]]
-- [[class adComputers]]
-- [[class adUsers]]
-- [[class adOUs]]
-- [[class adObj]]
-- [[class adUser]]
-- [[class adGroup]]
-- [[class adComputer]]
-- [[class adOU]]
+Classes whose objects are instantiated from adLDAP property methods
+- [[class adObjs]] (class object)
+- [[class adGroups]] ([[class adObjs]])
+- [[class adComputers]] ([[class adObjs]])
+- [[class adUsers]] ([[class adObjs]])
+- [[class adOUs]] ([[class adObjs]])
+- [[class adObj]] (class object)
+- [[class adUser]] ([[class adObj]])
+- [[class adGroup]] ([[class adObj]])
+- [[class adComputer]] ([[class adObj]])
+- [[class adOU]] ([[class adObj]])
 
 ###adobjstype.py
-- [[class adGenericAttr]]
-- [[class PrimaryGroupID]]
-- [[class unicodePwd]]
-- [[class UserAccountControl]]
-- [[class dn]]
-- [[class adTime0Z]]
-- [[class WhenChanged]]
-- [[class WhenCreated]]
-- [[class dSCorePropagationData]]
-- [[class adWinTimeStamp]]
-- [[class badPasswordTime]]
-- [[class lastLogon]]
-- [[class pwdLastSet]]
-- [[class lastLogonTimeStamp]]
-- [[class accountExpires]]
-- [[class mSMQSignCertificates]]
-- [[class adGenericMember]]
-- [[class memberOf]]
-- [[class member]]
-- [[class sAMAccountName]]
-- [[class ObjectGUID]]
-- [[class adGenericSid]]
-- [[class ObjectSid]]
-- [[class sIDHistory]]
-- [[class userWorkStations]]
-- [[class logonHours]]
-- [[class manager]]
-- [[class directreports]]
+- [[class adGenericAttr]] (class object)
+- [[class PrimaryGroupID]] ([[class adGenericAttr]])
+- [[class unicodePwd]] ([[class adGenericAttr]])
+- [[class UserAccountControl]] ([[class adGenericAttr]])
+- [[class dn]] ([[class adGenericAttr]])
+- [[class adTime0Z]] ([[class adGenericAttr]])
+- [[class WhenChanged]] ([[class adTime0Z]])
+- [[class WhenCreated]] ([[class adTime0Z]])
+- [[class dSCorePropagationData]] ([[class adGenericAttr]])
+- [[class adWinTimeStamp]] ([[class adGenericAttr]])
+- [[class badPasswordTime]] ([[class adWinTimeStamp]])
+- [[class lastLogon]] ([[class adWinTimeStamp]])
+- [[class pwdLastSet]] ([[class adWinTimeStamp]])
+- [[class lastLogonTimeStamp]] ([[class adWinTimeStamp]])
+- [[class accountExpires]] ([[class adWinTimeStamp]])
+- [[class mSMQSignCertificates]] ([[class adGenericAttr]])
+- [[class adGenericMember]] ([[class adGenericAttr]])
+- [[class memberOf]] ([[class adGenericMember]])
+- [[class member]] ([[class adGenericMember]])
+- [[class sAMAccountName]] ([[class adGenericAttr]])
+- [[class ObjectGUID]] ([[class adGenericAttr]])
+- [[class adGenericSid]] ([[class adGenericAttr]])
+- [[class ObjectSid]] ([[class adGenericSid]])
+- [[class sIDHistory]] ([[class adGenericSid]])
+- [[class userWorkStations]] ([[class adGenericAttr]])
+- [[class logonHours]] ([[class adGenericAttr]])
+- [[class manager]] ([[class adGenericAttr]])
+- [[class directreports]] ([[class adGenericAttr]])
