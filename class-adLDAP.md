@@ -24,7 +24,7 @@ Method to get random DC from domainControllers attribute. It is called from self
 - Attributes: self.controller
 
 ###connect(self):
-Method to configure minimun ldap parameters and create bind connection. It is called from self.__init__() method.
+Method to configure minimun ldap parameters and create bind connection. It is called from self.\__init__() method.
 - Params: None
 - Return: (Boolean) If True then success bind and valid credentials, else, not success bind or invalid credentials.
 - Attributes: None
@@ -44,11 +44,35 @@ Method to get [Max-Pwd-Age attribute value](https://msdn.microsoft.com/en-us/lib
 ###getDomainRID(self):
 Method to get [RID value](https://support.microsoft.com/en-us/kb/305475) from principal DN ObjectSID
 - Params: None
-- Return: [[class ObjectSID]]
+- Return: [[class ObjectSID]] instance
 - Attributes: None
 
 ###users(self):
+Property method to init adUsers class.
+- Params: None
+- Return: [[class adUsers]] instance
+- Attributes: None
+
 ###computers(self):
+Property method to init adComputers class.
+- Params: None
+- Return: [[class adComputers]] instance
+- Attributes: None
+
 ###groups(self):
+Property method to init adgroups class.
+- Params: None
+- Return: [[class adGroups]] instance
+- Attributes: None
+
 ###objs(self):
+Property method to init adObjs class.
+- Params: None
+- Return: [[class adObjs]] instance
+- Attributes: None
+
 ###ous(self):
+Property method to init adOUs class.
+- Params: None
+- Return: [[class adOUs]] instance
+- Attributes: None
