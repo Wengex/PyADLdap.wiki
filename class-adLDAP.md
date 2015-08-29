@@ -1,4 +1,44 @@
 Principal Class to init the Framework
 
 ###\__init__(self,dcs,username,password,basedn=None)
-Method construct. 
+Method constructor. Call to the self.connect() method to bind the LDAP connection.
+- Params:
+ * (List)dcs : Domain Controller list.
+ * (String)username : username to Active Directory ldap connect
+ * (string)password : the username password
+ * (string)basedn : minimun dcs to ldap connection must be work.
+- Return: None
+- Attributes: None
+
+###\__del__(self):
+Method destructor. Call the python ldap ubind_s method to unbind the LDAP connection
+- Params: None
+- Return: None
+- Attributes: None
+
+###getController(self):
+Method to get random DC from domainControllers attribute. It is called from self.connect() method and initialize the self.controller attribute.
+- Params: None
+- Return: None
+- Attributes: self.controller
+
+###connect(self):
+Method to configure minimun ldap parameters and create bind connection. It is called from self.__init__() method.
+- Params: None
+- Return: (Boolean) If True then success bind and valid credentials, else, not success bind or invalid credentials.
+- Attributes: None
+
+###authentication(self):
+Method to create bind connection and valid self.username and self.password credentials. 
+- Params: None
+- Return: (Boolean) If True then success bind and valid credentials, else, not success bind or invalid credentials.
+- Attributes: None
+
+###getADmaxPwdAge(self):
+
+###getDomainRID(self):
+###users(self):
+###computers(self):
+###groups(self):
+###objs(self):
+###ous(self):
