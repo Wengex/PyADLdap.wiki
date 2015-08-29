@@ -36,8 +36,17 @@ Method to create bind connection and valid self.username and self.password crede
 - Attributes: None
 
 ###getADmaxPwdAge(self):
+Method to get [Max-Pwd-Age attribute value](https://msdn.microsoft.com/en-us/library/ms676863%28v=vs.85%29.aspx)
+- Params: None
+- Return: [[class adGenericAttr]]
+- Attributes: None
 
 ###getDomainRID(self):
+Method to get [RID value](https://support.microsoft.com/en-us/kb/305475) from principal DN ObjectSID
+- Params: None
+- Return: [[class ObjectSID]]
+- Attributes: None
+
 ###users(self):
 ###computers(self):
 ###groups(self):
