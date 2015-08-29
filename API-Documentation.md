@@ -1,5 +1,10 @@
+###adldap.py
 - [[class adLDAP]]
+
+###adutils.py
 - [[class adUtils]]
+
+###adobjs.py
 - [[class adObjs]]
 - [[class adGroups]]
 - [[class adComputers]]
@@ -10,3 +15,33 @@
 - [[class adGroup]]
 - [[class adComputer]]
 - [[class adOU]]
+
+###adobjstype.py
+- [[class adGenericAttr]]
+- [[class PrimaryGroupID]]
+- [[class unicodePwd]]
+- [[class UserAccountControl]]
+- [[class dn]]
+- [[class adTime0Z]]
+- [[class WhenChanged]]
+- [[class WhenCreated]]
+- [[class dSCorePropagationData]]
+- [[class adWinTimeStamp]]
+- [[class badPasswordTime]]
+- [[class lastLogon]]
+- [[class pwdLastSet]]
+- [[class lastLogonTimeStamp]]
+- [[class accountExpires]]
+- [[class mSMQSignCertificates]]
+- [[class adGenericMember]]
+- [[class memberOf]]
+- [[class member]]
+- [[class sAMAccountName]]
+- [[class ObjectGUID]]
+- [[class adGenericSid]]
+- [[class ObjectSid]]
+- [[class sIDHistory]]
+- [[class userWorkStations]]
+- [[class logonHours]]
+- [[class manager]]
+- [[class directreports]]
