@@ -1,4 +1,5 @@
-Principal Class to init the Framework
+Principal Class to init the Framework. 
+This class inherits from [[class adUtils]]
 
 ###\__init__(self,dcs,username,password,basedn=None)
 Method constructor. Call to the self.connect() method to bind the LDAP connection.
